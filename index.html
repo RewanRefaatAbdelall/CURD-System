@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURD </title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+   
+<div class="container py-5">
+<div class="form-floating mb-3">
+  <input type="text" class="form-control" id="proudectName" >
+  <label for="proudectName">Proudect Name :</label>
+</div>
+<div class="form-floating mb-3">
+  <input type="number" class="form-control" id="proudectPrice">
+  <label for="proudectPrice">Proudect price :</label>
+</div>
+<div class="form-floating mb-3">
+  <input type="text" class="form-control" id="categrey" >
+  <label for="categrey">prodect categrey</label>
+</div>
+<div class="form-floating mb-3">
+  <input type="file" class="form-control" id="photo" >
+  <label for="photo">chooes photo</label>
+</div>
+
+<button class="bg-primary btn d-block" onclick="addCart()" id ="addBtn">add to cared</button>
+<button class="bg-info btn  d-none "  onclick="UpData()" id="upDataBtn">up Data prodect</button>
+
+</div>
+
+<!--search  -->
+<div class="container">
+
+<div class="form-floating mb-3">
+  <input type="search" class="form-control" id="search" oninput="search(this.value)" >
+  <label for="search"> Search.....</label>
+</div>
+
+</div>
+<!--  -->
+<div class="container">
+  <div class="row gy-5  " id="myData">
+  </div>
+</div>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/scrpit.js"></script>
+</body>
+</html>
